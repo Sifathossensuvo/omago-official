@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 460" width="1200" height="460" role="img" aria-label="Omago architecture: visitors use the React storefront, which talks to an Express API on MongoDB. Buy Now sends visitors to partner stores.">
+  <defs>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#243846" flood-opacity=".14"/></filter>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9fb0ba"/></marker>
+    <linearGradient id="gg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2db57f"/><stop offset="1" stop-color="#1c9c72"/></linearGradient>
+  </defs>
+  <style>
+    .t{font-family:'Segoe UI','Helvetica Neue',Arial,'Noto Sans Bengali',sans-serif}
+    .h{font-size:20px;font-weight:700;fill:#243846}
+    .s{font-size:14px;font-weight:500;fill:#6b7c88}
+    .l{font-size:13px;font-weight:700;fill:#6b7c88}
+    .box{fill:#ffffff;stroke:#e5e9ec;stroke-width:1.5}
+    .ln{fill:none;stroke:#cfd8de;stroke-width:2.5;stroke-dasharray:6 7}
+  </style>
+  <rect width="1200" height="460" rx="24" fill="#f6f9f8"/>
+
+  <!-- connection lines -->
+  <path id="p1" class="ln" d="M232 230 H318" marker-end="url(#ar)"/>
+  <path id="p2" class="ln" d="M538 230 H624" marker-end="url(#ar)"/>
+  <path id="p3" class="ln" d="M844 230 H930" marker-end="url(#ar)"/>
+  <path id="p4" class="ln" d="M428 118 V180"/>
+  <path id="p4b" class="ln" d="M428 118 C428 118 428 150 520 150 H640 C700 150 734 160 734 180"/>
+  <path id="p5" class="ln" d="M428 280 V352" marker-end="url(#ar)"/>
+  <path id="p6" class="ln" d="M520 270 C560 330 640 340 700 352" marker-end="url(#ar)"/>
+
+  <!-- nodes -->
+  <g class="t" filter="url(#sh)">
+    <rect class="box" x="30" y="180" width="202" height="100" rx="18"/>
+    <rect class="box" x="318" y="180" width="220" height="100" rx="18"/>
+    <rect class="box" x="624" y="180" width="220" height="100" rx="18"/>
+    <rect class="box" x="930" y="180" width="240" height="100" rx="18"/>
+    <rect class="box" x="318" y="30" width="220" height="88" rx="18"/>
+    <rect class="box" x="318" y="352" width="220" height="86" rx="18"/>
+    <rect class="box" x="640" y="352" width="260" height="86" rx="18"/>
+  </g>
+
+  <!-- icons + text -->
+  <g class="t">
+    <!-- visitor -->
+    <rect x="52" y="206" width="38" height="48" rx="8" fill="none" stroke="#243846" stroke-width="3"/><circle cx="71" cy="246" r="2.4" fill="#243846"/>
+    <text class="h" x="104" y="226">Visitors</text><text class="s" x="104" y="248">Phone · Tablet · PC</text>
+
+    <!-- storefront -->
+    <rect x="340" y="206" width="40" height="40" rx="12" fill="url(#gg)"/><path d="M350 219h20l-2 15h-16z" fill="#fff"/><path d="M355 219c0-5 2-7 5-7s5 2 5 7" fill="none" stroke="#fdc040" stroke-width="2.5" stroke-linecap="round"/>
+    <text class="h" x="392" y="226">Storefront</text><text class="s" x="340" y="268">React · Vite · Tailwind</text>
+    <text class="l" x="392" y="244" fill="#2db57f" style="fill:#2db57f">Netlify / Vercel</text>
+
+    <!-- api -->
+    <rect x="646" y="206" width="40" height="40" rx="12" fill="#243846"/><path d="M657 221l-6 5 6 5M675 221l6 5-6 5M668 217l-4 18" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" transform="translate(-2 0)"/>
+    <text class="h" x="698" y="226">REST API</text><text class="s" x="646" y="268">Node.js · Express · JWT</text>
+    <text class="l" x="698" y="244" style="fill:#2db57f">Render</text>
+
+    <!-- db -->
+    <ellipse cx="974" cy="218" rx="19" ry="8" fill="#2db57f"/><path d="M955 218v20c0 5 8 9 19 9s19-4 19-9v-20" fill="#1c9c72"/><ellipse cx="974" cy="218" rx="19" ry="8" fill="#43d19a"/>
+    <text class="h" x="1006" y="226">MongoDB</text><text class="s" x="1006" y="248">Atlas</text><text class="s" x="954" y="268">Products · Banners · Settings</text>
+
+    <!-- admin -->
+    <circle cx="362" cy="62" r="20" fill="#fdc040"/><path d="M352 70c2-9 18-9 20 0M362 50a6 6 0 100 12 6 6 0 000-12" fill="#fff"/>
+    <text class="h" x="394" y="68">Admin panel</text><text class="s" x="394" y="90">/admin · full control</text>
+
+    <!-- partner -->
+    <rect x="340" y="376" width="36" height="36" rx="10" fill="#fdc040"/><path d="M349 388h18l-2 14h-14z" fill="none" stroke="#fff" stroke-width="2.6" stroke-linejoin="round"/>
+    <text class="h" x="388" y="394">Partner stores</text><text class="s" x="388" y="414">Checkout happens here</text>
+
+    <!-- ads -->
+    <rect x="662" y="376" width="36" height="36" rx="10" fill="#e5eef3"/><rect x="668" y="386" width="24" height="12" rx="3" fill="none" stroke="#6b7c88" stroke-width="2.4"/>
+    <text class="h" x="710" y="394">Ad networks</text><text class="s" x="710" y="414">Sandboxed, fixed height</text>
+
+    <!-- line labels -->
+    <text class="l" x="440" y="318" text-anchor="start" style="fill:#e0a21c">Buy Now</text>
+    <text class="l" x="586" y="345" style="fill:#6b7c88">lazy iframe</text>
+    <text class="l" x="236" y="220">visit</text><text class="l" x="542" y="220">JSON</text><text class="l" x="854" y="220">query</text>
+  </g>
+
+  <!-- animated traffic -->
+  <circle r="6" fill="#2db57f"><animateMotion dur="1.6s" repeatCount="indefinite" path="M232 230 H318"/></circle>
+  <circle r="6" fill="#2db57f"><animateMotion dur="1.6s" begin=".4s" repeatCount="indefinite" path="M538 230 H624"/></circle>
+  <circle r="6" fill="#2db57f"><animateMotion dur="1.6s" begin=".8s" repeatCount="indefinite" path="M844 230 H930"/></circle>
+  <circle r="5" fill="#fdc040"><animateMotion dur="1.9s" begin=".2s" repeatCount="indefinite" path="M428 118 C428 118 428 150 520 150 H640 C700 150 734 160 734 180"/></circle>
+  <circle r="6" fill="#fdc040"><animateMotion dur="1.5s" begin=".6s" repeatCount="indefinite" path="M428 280 V352"/></circle>
+  <circle r="5" fill="#9fb0ba"><animateMotion dur="2.2s" begin=".1s" repeatCount="indefinite" path="M520 270 C560 330 640 340 700 352"/></circle>
+  <circle r="5" fill="#2db57f" opacity=".7"><animateMotion dur="1.6s" begin="1.2s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear" path="M538 230 H624"/></circle>
+  <circle r="5" fill="#2db57f" opacity=".7"><animateMotion dur="1.6s" begin=".2s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear" path="M844 230 H930"/></circle>
+</svg>

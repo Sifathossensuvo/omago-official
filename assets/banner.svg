@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 440" width="1280" height="440" role="img" aria-label="Omago, hand-picked deals store">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2db57f"/><stop offset=".55" stop-color="#1c9c72"/><stop offset="1" stop-color="#0d6a66"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".22" cy=".28" r=".65">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".38"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="img" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#bff0d9"/><stop offset="1" stop-color="#6fd0a8"/></linearGradient>
+    <linearGradient id="img2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe3a1"/><stop offset="1" stop-color="#fdc040"/></linearGradient>
+    <linearGradient id="img3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#cfe3ff"/><stop offset="1" stop-color="#8fb8f5"/></linearGradient>
+    <clipPath id="round"><rect width="1280" height="440" rx="28"/></clipPath>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#06352f" flood-opacity=".35"/></filter>
+    <g id="card">
+      <rect width="172" height="214" rx="16" fill="#ffffff"/>
+      <rect x="12" y="12" width="148" height="110" rx="11"/>
+      <rect x="12" y="134" width="118" height="9" rx="4.5" fill="#243846" opacity=".85"/>
+      <rect x="12" y="150" width="78" height="8" rx="4" fill="#243846" opacity=".3"/>
+      <g fill="#ffb400"><circle cx="18" cy="172" r="4.5"/><circle cx="32" cy="172" r="4.5"/><circle cx="46" cy="172" r="4.5"/><circle cx="60" cy="172" r="4.5"/><circle cx="74" cy="172" r="4.5" opacity=".35"/></g>
+      <rect x="12" y="186" width="54" height="14" rx="5" fill="#fb3737"/>
+      <rect x="122" y="180" width="38" height="26" rx="8" fill="#eef6f2"/>
+      <path d="M133 188h2.4l1.6 8h10l1.4-6h-12.6" fill="none" stroke="#2db57f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </defs>
+
+  <g clip-path="url(#round)">
+    <rect width="1280" height="440" fill="url(#bg)"/>
+    <rect width="1280" height="440" fill="url(#glow)">
+      <animate attributeName="opacity" values=".55;1;.55" dur="7s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- soft floating bubbles -->
+    <g fill="#ffffff">
+      <circle cx="610" cy="70" r="9" opacity=".18"><animate attributeName="cy" values="70;48;70" dur="5s" repeatCount="indefinite"/></circle>
+      <circle cx="700" cy="150" r="5" opacity=".25"><animate attributeName="cy" values="150;128;150" dur="4s" repeatCount="indefinite"/></circle>
+      <circle cx="540" cy="360" r="7" opacity=".16"><animate attributeName="cy" values="360;338;360" dur="6s" repeatCount="indefinite"/></circle>
+      <circle cx="1230" cy="250" r="10" opacity=".14"><animate attributeName="cy" values="250;226;250" dur="5.5s" repeatCount="indefinite"/></circle>
+      <circle cx="60" cy="60" r="6" opacity=".2"><animate attributeName="cy" values="60;40;60" dur="4.5s" repeatCount="indefinite"/></circle>
+    </g>
+    <g fill="#fdc040">
+      <circle cx="760" cy="40" r="7"><animate attributeName="cy" values="40;62;40" dur="4.2s" repeatCount="indefinite"/></circle>
+      <circle cx="420" cy="400" r="6" opacity=".9"><animate attributeName="cy" values="400;380;400" dur="3.6s" repeatCount="indefinite"/></circle>
+    </g>
+
+    <!-- logo tile -->
+    <g transform="translate(88 96)">
+      <rect width="84" height="84" rx="24" fill="#ffffff" opacity=".2"/>
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="2.6s" repeatCount="indefinite"/>
+        <path d="M24 30h38l-4 30H28z" fill="#ffffff"/>
+        <path d="M34 30c0-8 4-12 9-12s9 4 9 12" fill="none" stroke="#fdc040" stroke-width="4.5" stroke-linecap="round"/>
+        <circle cx="38" cy="43" r="3" fill="#2db57f"/><circle cx="52" cy="43" r="3" fill="#2db57f"/>
+      </g>
+    </g>
+
+    <!-- title -->
+    <g font-family="'Segoe UI','Helvetica Neue',Arial,'Noto Sans Bengali','Nirmala UI',sans-serif">
+      <text x="196" y="168" font-size="96" font-weight="800" fill="#ffffff" letter-spacing="-2">Omago
+        <animate attributeName="opacity" values="0;1" dur="1s" fill="freeze"/>
+      </text>
+      <text x="198" y="228" font-size="44" font-weight="700" fill="#fdc040">ও মা গো!
+        <animate attributeName="opacity" values="0;1" dur="1.4s" fill="freeze"/>
+      </text>
+
+      <!-- rotating taglines -->
+      <g font-size="27" font-weight="600" fill="#ffffff">
+        <text x="92" y="305" opacity="0">Hand-picked deals. Honest prices.
+          <animate attributeName="opacity" values="0;1;1;0;0;0;0;0;0;0" keyTimes="0;.04;.28;.33;.34;.66;.67;.99;1;1" dur="12s" repeatCount="indefinite"/>
+          <animateTransform attributeName="transform" type="translate" values="0 10;0 0;0 0;0 -10;0 -10" keyTimes="0;.04;.28;.33;1" dur="12s" repeatCount="indefinite"/>
+        </text>
+        <text x="92" y="305" opacity="0">Tap Buy Now. Checkout on trusted partner stores.
+          <animate attributeName="opacity" values="0;0;0;1;1;0;0;0;0" keyTimes="0;.33;.34;.38;.61;.66;.67;.99;1" dur="12s" repeatCount="indefinite"/>
+          <animateTransform attributeName="transform" type="translate" values="0 10;0 10;0 0;0 0;0 -10;0 -10" keyTimes="0;.34;.38;.61;.66;1" dur="12s" repeatCount="indefinite"/>
+        </text>
+        <text x="92" y="305" opacity="0">ও মা গো! এত কম দাম?
+          <animate attributeName="opacity" values="0;0;0;1;1;0;0" keyTimes="0;.66;.67;.71;.95;1;1" dur="12s" repeatCount="indefinite"/>
+          <animateTransform attributeName="transform" type="translate" values="0 10;0 10;0 0;0 0;0 -10;0 -10" keyTimes="0;.67;.71;.95;1;1" dur="12s" repeatCount="indefinite"/>
+        </text>
+      </g>
+      <g font-size="17" font-weight="600" fill="#ffffff" opacity=".78">
+        <text x="92" y="348">React  ·  Node.js  ·  MongoDB  ·  Bilingual (বাংলা / English)</text>
+      </g>
+    </g>
+
+    <!-- floating product cards -->
+    <g filter="url(#shadow)">
+      <g transform="translate(818 58) rotate(-7)">
+        <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -14;0 0" dur="5.2s" repeatCount="indefinite"/>
+          <use href="#card"/><rect x="12" y="12" width="148" height="110" rx="11" fill="url(#img)"/>
+          <g transform="translate(112 22)"><circle cx="20" cy="20" r="20" fill="#fdc040"/><text x="20" y="25" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="800" fill="#ffffff">-30%</text></g>
+        </g>
+      </g>
+      <g transform="translate(956 108) rotate(4)">
+        <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -18;0 0" dur="6.4s" begin="-2s" repeatCount="indefinite"/>
+          <use href="#card"/><rect x="12" y="12" width="148" height="110" rx="11" fill="url(#img2)"/>
+          <g transform="translate(112 22)"><circle cx="20" cy="20" r="20" fill="#fb3737"/><text x="20" y="25" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="800" fill="#ffffff">-41%</text><animateTransform attributeName="transform" type="scale" additive="sum" values="1;1.08;1" dur="2.4s" repeatCount="indefinite"/></g>
+        </g>
+      </g>
+      <g transform="translate(1120 54) rotate(9) scale(.82)">
+        <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -12;0 0" dur="4.8s" begin="-1s" repeatCount="indefinite"/>
+          <use href="#card"/><rect x="12" y="12" width="148" height="110" rx="11" fill="url(#img3)"/>
+        </g>
+      </g>
+    </g>
+
+    <!-- waves -->
+    <path d="M0 360 q160 -56 320 0 t320 0 t320 0 t320 0 t320 0 t320 0 V440 H0 Z" fill="#ffffff" opacity=".10">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-640 0" dur="16s" repeatCount="indefinite"/>
+    </path>
+    <path d="M0 384 q160 -46 320 0 t320 0 t320 0 t320 0 t320 0 t320 0 V440 H0 Z" fill="#ffffff" opacity=".14">
+      <animateTransform attributeName="transform" type="translate" from="-640 0" to="0 0" dur="11s" repeatCount="indefinite"/>
+    </path>
+    <path d="M0 410 q160 -36 320 0 t320 0 t320 0 t320 0 t320 0 t320 0 V440 H0 Z" fill="#0a5c58" opacity=".92">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-640 0" dur="8s" repeatCount="indefinite"/>
+    </path>
+  </g>
+</svg>

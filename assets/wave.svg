@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 200" width="1280" height="200" role="img" aria-label="Omago footer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2db57f"/><stop offset="1" stop-color="#0d6a66"/></linearGradient>
+    <clipPath id="c"><rect width="1280" height="200" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="1280" height="200" fill="url(#bg)"/>
+    <path d="M0 120 q160 -48 320 0 t320 0 t320 0 t320 0 t320 0 t320 0 V200 H0 Z" fill="#fff" opacity=".1"><animateTransform attributeName="transform" type="translate" from="0 0" to="-640 0" dur="15s" repeatCount="indefinite"/></path>
+    <path d="M0 146 q160 -40 320 0 t320 0 t320 0 t320 0 t320 0 t320 0 V200 H0 Z" fill="#fff" opacity=".16"><animateTransform attributeName="transform" type="translate" from="-640 0" to="0 0" dur="10s" repeatCount="indefinite"/></path>
+    <g font-family="'Segoe UI','Helvetica Neue',Arial,'Noto Sans Bengali','Nirmala UI',sans-serif" text-anchor="middle">
+      <text x="640" y="78" font-size="40" font-weight="800" fill="#fff">ও মা গো!<animate attributeName="opacity" values=".85;1;.85" dur="3s" repeatCount="indefinite"/></text>
+      <text x="640" y="112" font-size="19" font-weight="600" fill="#fff" opacity=".9">Made with care in Bangladesh</text>
+    </g>
+    <circle cx="170" cy="60" r="8" fill="#fdc040"><animate attributeName="cy" values="60;44;60" dur="3.4s" repeatCount="indefinite"/></circle>
+    <circle cx="1110" cy="70" r="6" fill="#fdc040"><animate attributeName="cy" values="70;52;70" dur="4s" repeatCount="indefinite"/></circle>
+    <path d="M0 172 q160 -34 320 0 t320 0 t320 0 t320 0 t320 0 t320 0 V200 H0 Z" fill="#0a5c58" opacity=".92"><animateTransform attributeName="transform" type="translate" from="0 0" to="-640 0" dur="7s" repeatCount="indefinite"/></path>
+  </g>
+</svg>
